@@ -1,0 +1,20 @@
+[tool.ruff]
+line-length = 79
+target-version = "py312"
+exclude = [".venv"]
+
+[tool.ruff.lint]
+# E/W - pycodestyle (PEP-8), F - pyflakes, I - isort,
+# N - pep8-naming, D - pydocstyle, UP - pyupgrade, B - bugbear
+select = ["E", "W", "F", "I", "N", "D", "UP", "B"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "pep257"
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["D104"]
+"labs/lab01/*.py" = ["E402"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
